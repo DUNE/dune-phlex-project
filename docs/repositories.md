@@ -8,8 +8,8 @@ The Phlex framework is developed under the `Framework-R-D` GitHub organization. 
 
 | Repository | Description |
 |---|---|
-| [Framework-R-D/phlex](https://github.com/Framework-R-D/phlex) | The Phlex framework itself. |
-| [Framework-R-D/phlex-design](https://github.com/Framework-R-D/phlex-design) | Framework-level design documents. |
+| [Framework-R-D/phlex](https://github.com/Framework-R-D/phlex) | The Phlex framework itself. User guide and API reference: [framework-r-d.github.io/phlex](https://framework-r-d.github.io/phlex/). |
+| [Framework-R-D/phlex-design](https://github.com/Framework-R-D/phlex-design) | Framework-level design documents, published at [framework-r-d.github.io/phlex-design](https://framework-r-d.github.io/phlex-design/). |
 | [Framework-R-D/phlex-coding-guidelines](https://github.com/Framework-R-D/phlex-coding-guidelines) | Coding guidelines for Phlex framework and plugin code. |
 | [Framework-R-D/core-software-documents](https://github.com/Framework-R-D/core-software-documents) | Core software design documents underlying the framework. |
 | [Framework-R-D/phlex-examples](https://github.com/Framework-R-D/phlex-examples) | Example Phlex applications and plugins, and the source of the [*Migrating to Phlex*](https://framework-r-d.github.io/phlex-examples/) guide (`migration/doc/`, worked example in `migration/gauss_hit_finder/`). |
