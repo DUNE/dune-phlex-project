@@ -8,6 +8,7 @@ Workflow reference and design proposals for DUNE’s migration from `art` to [Ph
 
 ## Quick links
 
+- [Docs and tutorials](learning.md): the Phlex user guide, design document and hands-on tutorials. Start here if you are new to Phlex.
 - [*Migrating to Phlex*](https://framework-r-d.github.io/phlex-examples/): the Phlex developers' guide to moving an `art` module to Phlex (separation, extraction, binding), with LArSoft's `GausHitFinder` as the worked example. Start here if you are migrating code.
 - [Workflow reference](subsystems/index.md): what the six documented workflow presentations say about current production chains and Phlex-relevant needs.
 - [Hierarchy model](hierarchy-model.md): candidate data hierarchies and the evidence for each mapping.
@@ -21,7 +22,8 @@ Workflow reference and design proposals for DUNE’s migration from `art` to [Ph
 
 ## Who this is for
 
-- **New to Phlex and DUNE's migration to it**: start with [Workflow reference](subsystems/index.md), then [Migration status](migration-status.md).
+- **New to Phlex**: work through the [tutorials](learning.md#tutorials) and the [Phlex user guide](https://framework-r-d.github.io/phlex/).
+- **New to DUNE's migration to Phlex**: start with [Workflow reference](subsystems/index.md), then [Migration status](migration-status.md).
 - **Migrating an `art` module**: follow the Phlex developers' [*Migrating to Phlex*](https://framework-r-d.github.io/phlex-examples/) guide, and use [Existing art/FHiCL workflows](existing-art-workflows.md) to pick a concrete starting module.
 - **Building Phlex or the DUNE software stack with Spack**: see the companion [DUNE Spack Project](https://dune.github.io/dune-spack-project/).
 - **Deciding how to structure data for your subsystem**: read [Hierarchy model](hierarchy-model.md) alongside your own subsystem's page.
@@ -31,7 +33,7 @@ Workflow reference and design proposals for DUNE’s migration from `art` to [Ph
 ## Related
 
 - [DUNE Spack Project](https://dune.github.io/dune-spack-project/): the companion site for Spack and MPD, which DUNE uses to build and develop Phlex-era software.
-- [Phlex framework documentation](https://github.com/Framework-R-D/phlex): the framework itself.
+- [Phlex user guide and API reference](https://framework-r-d.github.io/phlex/): the framework's own documentation.
 
 ## Status
 
