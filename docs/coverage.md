@@ -45,7 +45,7 @@ The following gaps remain after the September 2026 documentation review. This re
 | Current progress | An owner-reviewed F2 update, repository status, blockers, and a dated public tracker |
 | Executable validation | A pinned software environment, sample inputs, commands, expected outputs, and comparison tolerances for the first migrated workflow |
 | FHiCL discrepancy | A release-specific check of the conflicting Reco2 filenames in the FD TPC and PDS presentations |
-| Convention decisions | Public proposals, review dates, and recorded adoption decisions for units, timestamps, and Python |
+| Convention decisions | Public proposals, review dates, and recorded adoption decisions for timestamps and Python |
 | Ownership | Confirmed maintainers and review contacts; presenting a workflow does not establish responsibility for its migration |
 
 ## How to interpret the six workflow pages
