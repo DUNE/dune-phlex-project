@@ -14,8 +14,9 @@ Workflow reference and design proposals for DUNE’s migration from `art` to [Ph
 - [Hierarchy model](hierarchy-model.md): candidate data hierarchies and the evidence for each mapping.
 - [I/O, persistence, and associations](io-persistence.md): the separation between Window scheduling, cross-layer access, and persistent relationships through FORM.
 - [Existing art/FHiCL workflows](existing-art-workflows.md): literal configurations and modules available as concrete migration and validation entry points.
-- [Conventions](conventions/index.md): DUNE-specific conventions being proposed for Phlex-era code (units, timestamps, Python), each marked with its actual adoption status.
+- [Conventions](conventions/index.md): DUNE-specific conventions for Phlex-era code (units, timestamps, Python), each marked with its actual adoption status.
 - [Ecosystem: dune-xerosere](ecosystem.md): Brett Viren's pathfinder umbrella environment for growing a DUNE ecosystem around Phlex.
+- [Phlex releases](releases.md): a timeline of every release, what each one added, and what to change when you upgrade.
 - [Migration status](migration-status.md): dated milestones, benchmark plans, and migration scope.
 - [Coverage and known gaps](coverage.md): what the site covers well and which DUNE software areas are still missing.
 - [Repositories](repositories.md): the DUNE-org and Framework-R-D-org repos relevant to Phlex.
@@ -27,7 +28,7 @@ Workflow reference and design proposals for DUNE’s migration from `art` to [Ph
 - **Migrating an `art` module**: follow the Phlex developers' [*Migrating to Phlex*](https://framework-r-d.github.io/phlex-examples/) guide, and use [Existing art/FHiCL workflows](existing-art-workflows.md) to pick a concrete starting module.
 - **Building Phlex or the DUNE software stack with Spack**: see the companion [DUNE Spack Project](https://dune.github.io/dune-spack-project/).
 - **Deciding how to structure data for your subsystem**: read [Hierarchy model](hierarchy-model.md) alongside your own subsystem's page.
-- **Writing Phlex-era code and wondering what conventions to follow**: [Conventions](conventions/index.md), and note that most of what's there is proposed, not yet ratified.
+- **Writing Phlex-era code and wondering what conventions to follow**: [Conventions](conventions/index.md), and note that only the units convention is ratified so far.
 - **Looking for where the actual code lives**: [Repositories](repositories.md).
 
 ## Related

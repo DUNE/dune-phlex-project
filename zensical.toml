@@ -27,6 +27,7 @@ nav = [
       { "Python" = "conventions/python.md" },
     ] },
   { "Ecosystem: dune-xerosere" = "ecosystem.md" },
+  { "Phlex releases" = "releases.md" },
   { "Milestones and scope" = "migration-status.md" },
   { "Coverage and gaps" = "coverage.md" },
   { "Repositories" = "repositories.md" },
