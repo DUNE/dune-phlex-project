@@ -99,3 +99,15 @@
   background: #D55E00;
 }
 .md-typeset .release h3 { margin-top: 0; }
+
+/* Menu: groups are bold, and their open sub-pages sit beside a guide line. */
+@media screen and (min-width: 76.25em) {
+  .md-nav--primary .md-nav__item--nested > .md-nav__container > a.md-nav__link,
+  .md-nav--primary .md-nav__item--nested > label.md-nav__link {
+    font-weight: 700;
+  }
+  .md-nav--primary .md-nav__item--nested > .md-nav > .md-nav__list {
+    margin-left: 0.6rem;
+    border-left: 2px solid var(--md-default-fg-color--lighter);
+  }
+}
