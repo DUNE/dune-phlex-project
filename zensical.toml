@@ -7,31 +7,37 @@ repo_name = "DUNE/dune-phlex-project"
 
 nav = [
   { "Home" = "index.md" },
+  { "Release timeline" = "releases.md" },
+  { "Milestones" = "migration-status.md" },
   { "Docs and tutorials" = "learning.md" },
-  { "Workflow reference" = [
+  { "Workflows" = [
       { "Overview" = "subsystems/index.md" },
       { "protoDUNE" = "subsystems/protodune.md" },
       { "ND prototypes" = "subsystems/nd-prototypes.md" },
-      { "ND sim/reco: ND-LAr+TMS" = "subsystems/nd-lar-tms.md" },
-      { "ND sim/reco: SAND" = "subsystems/sand.md" },
-      { "FD sim/reco: TPC" = "subsystems/fd-tpc.md" },
-      { "FD sim/reco: PDS" = "subsystems/fd-pds.md" },
+      { "ND: ND-LAr+TMS" = "subsystems/nd-lar-tms.md" },
+      { "ND: SAND" = "subsystems/sand.md" },
+      { "FD: TPC" = "subsystems/fd-tpc.md" },
+      { "FD: PDS" = "subsystems/fd-pds.md" },
+      { "Existing art/FHiCL" = "existing-art-workflows.md" },
     ] },
-  { "Hierarchy model" = "hierarchy-model.md" },
-  { "I/O and associations" = "io-persistence.md" },
-  { "Existing art/FHiCL workflows" = "existing-art-workflows.md" },
+  { "Data model" = [
+      { "Data hierarchy" = "hierarchy-model.md" },
+      { "I/O and associations" = "io-persistence.md" },
+    ] },
   { "Conventions" = [
       { "Overview" = "conventions/index.md" },
       { "Units (CLHEP)" = "conventions/units.md" },
       { "Timestamps" = "conventions/timestamps.md" },
       { "Python" = "conventions/python.md" },
     ] },
-  { "Ecosystem: dune-xerosere" = "ecosystem.md" },
-  { "Phlex releases" = "releases.md" },
-  { "Milestones and scope" = "migration-status.md" },
-  { "Coverage and gaps" = "coverage.md" },
-  { "Repositories" = "repositories.md" },
-  { "Contributing" = "contributing.md" },
+  { "Software" = [
+      { "Repositories" = "repositories.md" },
+      { "dune-xerosere" = "ecosystem.md" },
+    ] },
+  { "About this site" = [
+      { "Coverage and gaps" = "coverage.md" },
+      { "Contributing" = "contributing.md" },
+    ] },
 ]
 
 extra_css = ["stylesheets/extra.css"]
@@ -40,7 +46,7 @@ extra_css = ["stylesheets/extra.css"]
 logo = "images/dune-logo.jpeg"
 favicon = "images/favicon.png"
 features = [
-  "navigation.sections",
+  "navigation.path",
   "navigation.top",
   "navigation.footer",
   "navigation.indexes",
