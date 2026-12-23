@@ -16,6 +16,7 @@ Workflow reference and design proposals for DUNE’s migration from `art` to [Ph
 - [Existing art/FHiCL workflows](existing-art-workflows.md): literal configurations and modules available as concrete migration and validation entry points.
 - [Conventions](conventions/index.md): DUNE-specific conventions being proposed for Phlex-era code (units, timestamps, Python), each marked with its actual adoption status.
 - [Ecosystem: dune-xerosere](ecosystem.md): Brett Viren's pathfinder umbrella environment for growing a DUNE ecosystem around Phlex.
+- [Phlex releases](releases.md): a timeline of every release, what each one added, and what to change when you upgrade.
 - [Migration status](migration-status.md): dated milestones, benchmark plans, and migration scope.
 - [Coverage and known gaps](coverage.md): what the site covers well and which DUNE software areas are still missing.
 - [Repositories](repositories.md): the DUNE-org and Framework-R-D-org repos relevant to Phlex.
